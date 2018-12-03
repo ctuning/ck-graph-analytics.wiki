@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Workflow authors and contributors](#workflow-authors-and-contributors)
+- [Introduction](#introduction)
+- [Installing and customizing CK](#installing-and-customizing-ck)
+- [Helping CK to detect software dependencies](#helping-ck-to-detect-software-dependencies)
+  - [Other GCC compilers](#other-gcc-compilers)
+  - [Intel compilers](#intel-compilers)
+  - [Intel MPI library](#intel-mpi-library)
+- [Contacting the CK community](#contacting-the-ck-community)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+
+
+
+
+
 # Workflow authors and contributors
 
 * Flavio Vella, Free University of Bozen-Bolzano
