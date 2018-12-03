@@ -1,7 +1,7 @@
 # Workflow authors and contributors
 
 * Flavio Vella, Free University of Bozen-Bolzano
-* Grigori Fursin, dividiti/cTuning foundation (SC19 reproducibility vice-chair)
+* Grigori Fursin, dividiti/cTuning foundation
 
 
 
