@@ -1,0 +1,1 @@
+[Powered by Collective Knowledge](http://cKnowledge.org)
